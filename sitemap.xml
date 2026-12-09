@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://zstore-ai.co.il/guides/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://zstore-ai.co.il/assets/img/guides/guides-hub-search-lens-1280.webp?v=f70cb99f</image:loc></image:image>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://zstore-ai.co.il/guides/ai-search-geo/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://zstore-ai.co.il/assets/img/brand/desk-dashboard-1280.webp?v=501e6c20</image:loc></image:image>
@@ -145,6 +145,13 @@
     <image:image><image:loc>https://zstore-ai.co.il/assets/img/guides/gbp-search-constellation-storefront-1280.webp?v=b26ddd64</image:loc></image:image>
   </url>
   <url>
+    <loc>https://zstore-ai.co.il/guides/aeo-vs-geo/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://zstore-ai.co.il/assets/img/guides/aeo-prism-answer-panel-1280.webp?v=583f74c8</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://zstore-ai.co.il/about/</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>yearly</changefreq>
@@ -152,7 +159,7 @@
   </url>
   <url>
     <loc>https://zstore-ai.co.il/guides/glossary/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://zstore-ai.co.il/assets/img/guides/cover-websites-seo-1280.webp?v=37668f1c</image:loc></image:image>

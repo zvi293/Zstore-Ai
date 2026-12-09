@@ -360,7 +360,7 @@ https://zstore-ai.co.il/guides/new-website-seo/
 
 ### מה זה GEO, ואיך מופיעים בתשובות של מנועי AI?
 https://zstore-ai.co.il/guides/ai-search-geo/
-GEO (Generative Engine Optimization), שנקרא גם AEO או קידום במנועי AI, הוא התאמת האתר והנוכחות הדיגיטלית של העסק כך שעוזרי AI כמו ChatGPT, Gemini, Perplexity ו-Google AI Overviews יבינו מי העסק, יסמכו על המידע ויזכירו אותו בתשובות. בפועל זה שילוב של בסיס SEO תקין, אתר פתוח לסורקי AI, מידע עסקי מובנה ועקבי, תוכן שעונה ישירות על שאלות ואזכורים אמינים באתרים אחרים.
+GEO (Generative Engine Optimization), או קידום במנועי AI, הוא התאמת האתר והנוכחות הדיגיטלית של העסק כך שעוזרי AI כמו ChatGPT, Gemini, Perplexity ו-Google AI Overviews יבינו מי העסק, יסמכו על המידע ויזכירו אותו בתשובות. בפועל זה שילוב של בסיס SEO תקין, אתר פתוח לסורקי AI, מידע עסקי מובנה ועקבי, תוכן שעונה ישירות על שאלות ואזכורים אמינים באתרים אחרים.
 - צ׳ק־ליסט של 8 צעדים: פתיחה לסורקי AI; קובץ llms.txt; סימון ב-Schema; תשובה כבר בפתיחה; פרטי NAP עקביים; Google Business Profile, Search Console ו-Bing Webmaster Tools; אזכורים חיצוניים; תוכן מעודכן עם תאריכים.
 - מאיפה כל מנוע לוקח מידע (Google AI Overviews ו-Gemini, החיפוש של ChatGPT, Microsoft Copilot, Perplexity), איך מודדים וטעויות נפוצות.
 - ב-Zstore Ai הבסיס (אתר מהיר, מבנה כותרות נכון ו-Schema) נבנה בכל אתר; llms.txt, פתיחה לסורקי AI, סכמת ישויות ודוח אזכורים הם חלק ממה שאפשר לבחור.
@@ -383,9 +383,19 @@ https://zstore-ai.co.il/guides/google-business-profile/
 - ב-Zstore Ai כל אתר תדמית נבנה עם SEO מובנה וכפתור וואטסאפ בכל מסך; אפשר לבחור עמודי אזורים ו-Schema מורחב.
 - שאלות: האם הפרופיל עולה כסף (לא), תוך כמה זמן מופיעים במפות, מה עושים כשמישהו אחר פתח פרופיל לעסק (בקשת בעלות), מחיקת ביקורת שלילית (רק דיווח על הפרה), ומילות מפתח בשם העסק (נוגד את ההנחיות).
 
+### מה זה AEO, ובמה הוא שונה מ-GEO ו-SEO?
+https://zstore-ai.co.il/guides/aeo-vs-geo/
+AEO (Answer Engine Optimization, אופטימיזציה למנועי תשובות) הוא התאמת התוכן באתר כך שמנועי חיפוש ועוזרי AI יוכלו לשלוף ממנו תשובה ישירה לשאלה, ולהציג אותה בתקציר ה-AI של גוגל, בקטע מובלט, בעוזר קולי או בצ'אט. SEO מביא את האתר לרשימת התוצאות, GEO דואג שמנועי AI יזכירו ויצטטו את העסק, ו-AEO מתמקד ביחידה הקטנה ביותר: התשובה עצמה.
+- AEO או GEO: בשוק אין הסכמה על השמות והרבה משתמשים בשניהם לאותו דבר; כשמבחינים, AEO עוסק בתשובה הבודדת ו-GEO בתמונה הרחבה (אזכורים, הקשר, דיוק). הסדר הנכון לעסק: SEO קודם, אחריו AEO ומעליו GEO.
+- איזה משפט מנוע מצטט: משפט שעונה ישר על השאלה, מובן גם בלי שאר העמוד ומביא פרט מדויק. איך כותבים: שאלה אמיתית בכותרת, תשובה במשפט או שניים (בערך 40–60 מילים), ניסוח עצמאי בלי "זה" או "כמו שאמרנו", ואחר כך פירוט, דוגמה ותנאים.
+- פורמט לכל שאלה: "מה זה" = הגדרה, "איך" = צעדים ממוספרים, "מה ההבדל" = השוואה בנקודות, "כמה זמן" = טווח ותנאים, "האם" = כן/לא ואז למה, "מה עדיף" = קריטריונים.
+- Schema עוזר להבין את העמוד אבל לא מבטיח הופעה; מאז 2023 גוגל מציגה תוצאות FAQ מורחבות בעיקר לאתרי ממשלה ובריאות סמכותיים, והפסיקה להציג תוצאות HowTo. מדידה: רשימת שאלות קבועה שנבדקת פעם בחודש במנועים, שאילתות שאלה ב-Search Console, ונתוני הופעות בתשובות AI ב-Bing Webmaster Tools.
+- ב-Zstore Ai כל אתר נבנה עם SEO מובנה, עמוד מהיר וסימון Schema בסיסי; אפשר לבחור תוכן שאלות ותשובות, Schema מורחב, llms.txt ופתיחה לסורקי AI ודוח חודשי של אזכורים במנועי AI.
+- שאלות: האם AEO מחליף את SEO (לא), ההבדל בין AEO לקטע מובלט, למה ייכנסו לאתר אם ה-AI עונה בעצמו, האם צריך תוכן מיוחד למנועי AI (לא, כתיבה ברורה יותר), וכמה מילים צריכה להיות תשובה טובה.
+
 ### מילון מונחים: בניית אתרים, חנויות אונליין וקידום בגוגל וב-AI
 https://zstore-ai.co.il/guides/glossary/
-42 מונחים מוסברים בשפה פשוטה, עם חיפוש ולפי אות, ובמונחים המרכזיים קישור למדריך שמרחיב: אחסון אתרים (Hosting), אינדוקס (Indexing), אתר חנות (חנות אונליין), אתר סטטי (Static Site), אתר תדמית, ביטוי מפתח (Keyword), דומיין (Domain), דף נחיתה (Landing Page), המרה (Conversion), הצהרת נגישות, וריאציות מוצר, חשבונית דיגיטלית, ליד (Lead), מפת אתר (Sitemap), נגישות אתרים, נתונים מובנים (Schema), סליקה וחברת סליקה, פאנל ניהול, צ׳ק־אאוט (Checkout), קידום אורגני (SEO), קישור נכנס (Backlink), קישור פנימי (Internal Link), ת"י 5568, תעודת SSL ו-HTTPS, AEO (Answer Engine Optimization), Bing Webmaster Tools, CDN (Content Delivery Network), Core Web Vitals, CTA (קריאה לפעולה), GEO (Generative Engine Optimization), Google AI Overviews, Google Business Profile, Google Search Console, Google Shopping ו-Merchant Center, IndexNow, llms.txt, Local Pack (תוצאות מקומיות במפה), NAP (שם, כתובת, טלפון), PageSpeed Insights, PCI-DSS, robots.txt, WCAG.
+43 מונחים מוסברים בשפה פשוטה, עם חיפוש ולפי אות, ובמונחים המרכזיים קישור למדריך שמרחיב: אחסון אתרים (Hosting), אינדוקס (Indexing), אתר חנות (חנות אונליין), אתר סטטי (Static Site), אתר תדמית, ביטוי מפתח (Keyword), דומיין (Domain), דף נחיתה (Landing Page), המרה (Conversion), הצהרת נגישות, וריאציות מוצר, חשבונית דיגיטלית, ליד (Lead), מפת אתר (Sitemap), נגישות אתרים, נתונים מובנים (Schema), סליקה וחברת סליקה, פאנל ניהול, צ׳ק־אאוט (Checkout), קטע מובלט (Featured Snippet), קידום אורגני (SEO), קישור נכנס (Backlink), קישור פנימי (Internal Link), ת"י 5568, תעודת SSL ו-HTTPS, AEO (Answer Engine Optimization), Bing Webmaster Tools, CDN (Content Delivery Network), Core Web Vitals, CTA (קריאה לפעולה), GEO (Generative Engine Optimization), Google AI Overviews, Google Business Profile, Google Search Console, Google Shopping ו-Merchant Center, IndexNow, llms.txt, Local Pack (תוצאות מקומיות במפה), NAP (שם, כתובת, טלפון), PageSpeed Insights, PCI-DSS, robots.txt, WCAG.
 - עובדות על Zstore Ai מתוך המילון: האחסון כלול במנוי החודשי, יחד עם האבטחה, הגיבויים והתחזוקה; הדומיין נרשם על שם הלקוח; פאנל הניהול (בכל חנות, ובאתרי תדמית שבוחרים בו) בעברית ועובד גם מהטלפון; האתרים מכוונים לציון 90 ומעלה ב-PageSpeed Insights.
 
 ---
@@ -418,6 +428,7 @@ https://zstore-ai.co.il/guides/glossary/
 - Guide: https://zstore-ai.co.il/guides/ai-search-geo/
 - Guide: https://zstore-ai.co.il/guides/custom-website-vs-wix-shopify/
 - Guide: https://zstore-ai.co.il/guides/google-business-profile/
+- Guide: https://zstore-ai.co.il/guides/aeo-vs-geo/
 - Glossary (מילון מונחים): https://zstore-ai.co.il/guides/glossary/
 - Short version: https://zstore-ai.co.il/llms.txt
 - English site: https://zstore-ai.com/

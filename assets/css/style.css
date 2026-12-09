@@ -2154,7 +2154,7 @@ html.a11y-motion .ai-section .st-split .mark svg { opacity: .95 !important; }
 @media (max-width: 880px) {
   .faq-grid { grid-template-columns: 1fr; }
   /* relative (not static): the section's .orb is absolute, and an unpositioned aside gets painted under it */
-  .faq-aside { position: relative; }
+  .faq-aside { position: relative; top: auto; }
   .faq-item .faq-body { padding: 0 52px 20px 20px; }
 }
 

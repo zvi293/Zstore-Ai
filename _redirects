@@ -6,8 +6,6 @@
 # One canonical host: the Netlify subdomain serves a full copy of the site — send it to the domain.
 https://zstore-ai.netlify.app/*  https://zstore-ai.co.il/:splat  301!
 http://zstore-ai.netlify.app/*   https://zstore-ai.co.il/:splat  301!
-# http://www straight to the canonical host in one hop (instead of http://www -> https://www -> apex).
-http://www.zstore-ai.co.il/*     https://zstore-ai.co.il/:splat  301!
 
 # One canonical URL per page: /index.html and /<folder>/index.html collapse into the folder URL.
 # (No trailing-slash rules: Netlify matches /x and /x/ as one path, so /x -> /x/ would loop.)

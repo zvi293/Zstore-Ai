@@ -1,5 +1,5 @@
 # Zstore Ai / Full Site Content (llms-full.txt)
-# Last updated: 2026-11-17 | Canonical source: https://zstore-ai.co.il/llms-full.txt
+# Last updated: 2027-01-01 | Canonical source: https://zstore-ai.co.il/llms-full.txt
 
 > Zstore Ai הוא סטודיו ישראלי לבניית אתרים לעסקים, שהקים צבי משה: אתרי תדמית וחנויות אונליין (אתרי מכירות) בעברית, בעיצוב אישי מאפס (ללא תבניות), מהירים במיוחד, נגישים לפי ת"י 5568, עם קידום אורגני מובנה (SEO), ולמי שבוחר, גם קידום במנועי AI (GEO/AEO). אין חבילות: לכל סוג אתר יש הצעה אחת עם כל מה שהסטודיו מציע, הלקוח בוחר מה מתאים לו, ולפי היקף הבחירה מקבל הצעת מחיר אישית בוואטסאפ. יצירת קשר: וואטסאפ/טלפון 058-729-2029 (+972-58-729-2029), https://wa.me/972587292029. שעות מענה: ימים א׳–ה׳ 09:00–19:00. אתר: https://zstore-ai.co.il
 
@@ -393,9 +393,21 @@ AEO (Answer Engine Optimization, אופטימיזציה למנועי תשובו�
 - ב-Zstore Ai כל אתר נבנה עם SEO מובנה, עמוד מהיר וסימון Schema בסיסי; אפשר לבחור תוכן שאלות ותשובות, Schema מורחב, llms.txt ופתיחה לסורקי AI ודוח חודשי של אזכורים במנועי AI.
 - שאלות: האם AEO מחליף את SEO (לא), ההבדל בין AEO לקטע מובלט, למה ייכנסו לאתר אם ה-AI עונה בעצמו, האם צריך תוכן מיוחד למנועי AI (לא, כתיבה ברורה יותר), וכמה מילים צריכה להיות תשובה טובה.
 
+### עיצוב אתר לעסק: איך מתכננים עיצוב שמביא פניות
+https://zstore-ai.co.il/guides/business-website-design/
+עיצוב אתר לעסק הוא ההחלטה מה הגולש יראה קודם, מה הוא ירגיש ועל מה הוא ילחץ. עיצוב טוב מתחיל בפעולה אחת ברורה לכל עמוד, ממשיך בסגנון שמתאים ללקוחות, בשניים-שלושה צבעים, בפונט קריא בעברית ובתמונות אמיתיות, ונבדק קודם כול בטלפון.
+- סגנון נקבע משני צירים: שקט או נועז, קלאסי או מודרני. השאלה המנחה: מה הלקוח צריך להרגיש רגע לפני שהוא פונה.
+- צבעים: רקע רגוע, צבע משני מהלוגו וצבע פעולה ששמור לכפתורים; 60/30/10 הוא כלל אצבע, לא חוק. ניגודיות לפי WCAG AA: 4.5:1 לטקסט רגיל, 3:1 לטקסט גדול.
+- פונט בעברית: 16 פיקסלים לפחות לטקסט רץ בטלפון, מרווח שורות 1.5–1.7. בעברית אין אותיות גדולות, נטוי לרוב מלאכותי, וצריך לבדוק עירוב עם אנגלית ורישיון שימוש באתר.
+- מסך ראשון בטלפון עונה בלי גלילה: מה עושים, למי ומה הצעד הבא. כפתור אחד בולט ואזורי לחיצה של כ-44 פיקסלים.
+- בריף של 7 שאלות: הפעולה המרכזית, הלקוח, מה הוא צריך להרגיש, שלושה אתרים שאהבתם, אחד שלא, מה כבר קיים ומי מאשר.
+- 5 מבחנים לפני אישור: חמש השניות, הטשטוש, האגודל, הלוגו המוסתר והתוכן האמיתי.
+- ב-Zstore Ai כל אתר מעוצב מאפס, קודם לטלפון, עם נגישות לפי ת"י 5568 ויעד של 90 ומעלה ב-PageSpeed; אתר תדמית עולה בדרך כלל תוך 7–14 ימי עסקים.
+- שאלות: כמה צבעים, עיצוב בלי לוגו, איך נותנים משוב למעצב, השפעת העיצוב על הקידום בגוגל, וכל כמה זמן מרעננים.
+
 ### מילון מונחים: בניית אתרים, חנויות אונליין וקידום בגוגל וב-AI
 https://zstore-ai.co.il/guides/glossary/
-43 מונחים מוסברים בשפה פשוטה, עם חיפוש ולפי אות, ובמונחים המרכזיים קישור למדריך שמרחיב: אחסון אתרים (Hosting), אינדוקס (Indexing), אתר חנות (חנות אונליין), אתר סטטי (Static Site), אתר תדמית, ביטוי מפתח (Keyword), דומיין (Domain), דף נחיתה (Landing Page), המרה (Conversion), הצהרת נגישות, וריאציות מוצר, חשבונית דיגיטלית, ליד (Lead), מפת אתר (Sitemap), נגישות אתרים, נתונים מובנים (Schema), סליקה וחברת סליקה, פאנל ניהול, צ׳ק־אאוט (Checkout), קטע מובלט (Featured Snippet), קידום אורגני (SEO), קישור נכנס (Backlink), קישור פנימי (Internal Link), ת"י 5568, תעודת SSL ו-HTTPS, AEO (Answer Engine Optimization), Bing Webmaster Tools, CDN (Content Delivery Network), Core Web Vitals, CTA (קריאה לפעולה), GEO (Generative Engine Optimization), Google AI Overviews, Google Business Profile, Google Search Console, Google Shopping ו-Merchant Center, IndexNow, llms.txt, Local Pack (תוצאות מקומיות במפה), NAP (שם, כתובת, טלפון), PageSpeed Insights, PCI-DSS, robots.txt, WCAG.
+45 מונחים מוסברים בשפה פשוטה, עם חיפוש ולפי אות, ובמונחים המרכזיים קישור למדריך שמרחיב: אחסון אתרים (Hosting), אינדוקס (Indexing), אתר חנות (חנות אונליין), אתר סטטי (Static Site), אתר תדמית, ביטוי מפתח (Keyword), דומיין (Domain), דף נחיתה (Landing Page), היררכיה חזותית (Visual Hierarchy), המרה (Conversion), הצהרת נגישות, וריאציות מוצר, חשבונית דיגיטלית, ליד (Lead), מפת אתר (Sitemap), נגישות אתרים, ניגודיות צבעים (Contrast), נתונים מובנים (Schema), סליקה וחברת סליקה, פאנל ניהול, צ׳ק־אאוט (Checkout), קטע מובלט (Featured Snippet), קידום אורגני (SEO), קישור נכנס (Backlink), קישור פנימי (Internal Link), ת"י 5568, תעודת SSL ו-HTTPS, AEO (Answer Engine Optimization), Bing Webmaster Tools, CDN (Content Delivery Network), Core Web Vitals, CTA (קריאה לפעולה), GEO (Generative Engine Optimization), Google AI Overviews, Google Business Profile, Google Search Console, Google Shopping ו-Merchant Center, IndexNow, llms.txt, Local Pack (תוצאות מקומיות במפה), NAP (שם, כתובת, טלפון), PageSpeed Insights, PCI-DSS, robots.txt, WCAG.
 - עובדות על Zstore Ai מתוך המילון: האחסון כלול במנוי החודשי, יחד עם האבטחה, הגיבויים והתחזוקה; הדומיין נרשם על שם הלקוח; פאנל הניהול (בכל חנות, ובאתרי תדמית שבוחרים בו) בעברית ועובד גם מהטלפון; האתרים מכוונים לציון 90 ומעלה ב-PageSpeed Insights.
 
 ---
@@ -429,6 +441,7 @@ https://zstore-ai.co.il/guides/glossary/
 - Guide: https://zstore-ai.co.il/guides/custom-website-vs-wix-shopify/
 - Guide: https://zstore-ai.co.il/guides/google-business-profile/
 - Guide: https://zstore-ai.co.il/guides/aeo-vs-geo/
+- Guide: https://zstore-ai.co.il/guides/business-website-design/
 - Glossary (מילון מונחים): https://zstore-ai.co.il/guides/glossary/
 - Short version: https://zstore-ai.co.il/llms.txt
 - English site: https://zstore-ai.com/
